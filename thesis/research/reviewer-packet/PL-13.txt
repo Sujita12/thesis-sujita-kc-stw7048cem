@@ -1,0 +1,11 @@
+Disaster Recovery Policy
+
+Backup
+The platform team creates daily backups of production databases and stores a copy in a separate region.
+
+Recovery
+Tier-one database recovery has a four-hour target. Operators follow the recovery runbook and record deviations.
+
+Testing
+Restore a sample database quarterly and retain a dated test record.
+

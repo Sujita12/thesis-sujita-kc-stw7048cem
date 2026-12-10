@@ -1,0 +1,11 @@
+Information Security Policy
+
+Accountability
+Every service has an owner responsible for keeping its security controls documented.
+
+Monitoring
+The operations team monitors alerts during business hours. Overnight alerts queue until the next staffed shift.
+
+Training
+Employees receive a security briefing during onboarding. Refresher training is encouraged when workload allows.
+

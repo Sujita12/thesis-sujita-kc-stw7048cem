@@ -1,0 +1,405 @@
+{
+  "version": "synthetic-corpus-1.0",
+  "documents": [
+    {
+      "id": "PL-01",
+      "category": "Access Control Policy",
+      "sections": [
+        {
+          "id": "PL-01-S1",
+          "heading": "Access provisioning",
+          "start": 43,
+          "end": 166
+        },
+        {
+          "id": "PL-01-S2",
+          "heading": "Review and removal",
+          "start": 187,
+          "end": 315
+        },
+        {
+          "id": "PL-01-S3",
+          "heading": "Emergency access",
+          "start": 334,
+          "end": 465
+        }
+      ],
+      "sha256": "4e1cbc275da7860ee26173e0ff518630b27ae52cf2e79c2e50b7cb8def0d4a6a"
+    },
+    {
+      "id": "PL-02",
+      "category": "Access Control Policy",
+      "sections": [
+        {
+          "id": "PL-02-S1",
+          "heading": "Identity enrollment",
+          "start": 43,
+          "end": 149
+        },
+        {
+          "id": "PL-02-S2",
+          "heading": "Privileged accounts",
+          "start": 171,
+          "end": 267
+        },
+        {
+          "id": "PL-02-S3",
+          "heading": "Exceptions",
+          "start": 280,
+          "end": 403
+        }
+      ],
+      "sha256": "90fa3d6f12a44553144e616d340abaeec118a480e0e13bb444465960097461c0"
+    },
+    {
+      "id": "PL-03",
+      "category": "Information Security Policy",
+      "sections": [
+        {
+          "id": "PL-03-S1",
+          "heading": "Governance",
+          "start": 40,
+          "end": 148
+        },
+        {
+          "id": "PL-03-S2",
+          "heading": "Risk treatment",
+          "start": 165,
+          "end": 302
+        },
+        {
+          "id": "PL-03-S3",
+          "heading": "Related documents",
+          "start": 322,
+          "end": 442
+        }
+      ],
+      "sha256": "c85c30b9798f202acc9afe350b5a50f1c34aa882ed5c18591184b9647c28ccfa"
+    },
+    {
+      "id": "PL-04",
+      "category": "Information Security Policy",
+      "sections": [
+        {
+          "id": "PL-04-S1",
+          "heading": "Accountability",
+          "start": 44,
+          "end": 128
+        },
+        {
+          "id": "PL-04-S2",
+          "heading": "Monitoring",
+          "start": 141,
+          "end": 252
+        },
+        {
+          "id": "PL-04-S3",
+          "heading": "Training",
+          "start": 263,
+          "end": 374
+        }
+      ],
+      "sha256": "cd6c2409db631dd9dfa41ac8f6d7c41202be2a88ecf63ca3213f4a75268dcd45"
+    },
+    {
+      "id": "PL-05",
+      "category": "Incident Response Policy",
+      "sections": [
+        {
+          "id": "PL-05-S1",
+          "heading": "Reporting",
+          "start": 36,
+          "end": 150
+        },
+        {
+          "id": "PL-05-S2",
+          "heading": "Escalation",
+          "start": 163,
+          "end": 279
+        },
+        {
+          "id": "PL-05-S3",
+          "heading": "Closure",
+          "start": 289,
+          "end": 392
+        }
+      ],
+      "sha256": "8639011904085b803c336dfe9cac50b96b536590a72148efe7069bc501a622a1"
+    },
+    {
+      "id": "PL-06",
+      "category": "Incident Response Policy",
+      "sections": [
+        {
+          "id": "PL-06-S1",
+          "heading": "Signal intake",
+          "start": 40,
+          "end": 122
+        },
+        {
+          "id": "PL-06-S2",
+          "heading": "Response",
+          "start": 133,
+          "end": 251
+        },
+        {
+          "id": "PL-06-S3",
+          "heading": "Review",
+          "start": 260,
+          "end": 363
+        }
+      ],
+      "sha256": "eb266e6ec2feb7abff887e87928a5d54acd1bc1612bdf7d65c7a6b79d99f09ff"
+    },
+    {
+      "id": "PL-07",
+      "category": "Acceptable Use Policy",
+      "sections": [
+        {
+          "id": "PL-07-S1",
+          "heading": "Work accounts",
+          "start": 37,
+          "end": 138
+        },
+        {
+          "id": "PL-07-S2",
+          "heading": "Information transfer",
+          "start": 161,
+          "end": 277
+        },
+        {
+          "id": "PL-07-S3",
+          "heading": "Reporting and exceptions",
+          "start": 304,
+          "end": 408
+        }
+      ],
+      "sha256": "c30d7b797757e583c10cebb3013c47ca13be33c2b03ee14a90faab65a9514a0a"
+    },
+    {
+      "id": "PL-08",
+      "category": "Acceptable Use Policy",
+      "sections": [
+        {
+          "id": "PL-08-S1",
+          "heading": "Devices",
+          "start": 31,
+          "end": 101
+        },
+        {
+          "id": "PL-08-S2",
+          "heading": "Software",
+          "start": 112,
+          "end": 218
+        },
+        {
+          "id": "PL-08-S3",
+          "heading": "Training",
+          "start": 229,
+          "end": 319
+        }
+      ],
+      "sha256": "a1d831a6a011c4b622c15273c835bc66f31585648d9ad49aa73853df3d39c5d1"
+    },
+    {
+      "id": "PL-09",
+      "category": "Data Protection Policy",
+      "sections": [
+        {
+          "id": "PL-09-S1",
+          "heading": "Data classification",
+          "start": 44,
+          "end": 140
+        },
+        {
+          "id": "PL-09-S2",
+          "heading": "Storage and transmission",
+          "start": 167,
+          "end": 278
+        },
+        {
+          "id": "PL-09-S3",
+          "heading": "Disposal",
+          "start": 289,
+          "end": 386
+        }
+      ],
+      "sha256": "306e7f04cd11e3de34d6db9c146c186cf3eb4bc60466b026cb0cbda52707054a"
+    },
+    {
+      "id": "PL-10",
+      "category": "Data Protection Policy",
+      "sections": [
+        {
+          "id": "PL-10-S1",
+          "heading": "Customer exports",
+          "start": 41,
+          "end": 151
+        },
+        {
+          "id": "PL-10-S2",
+          "heading": "Local copies",
+          "start": 166,
+          "end": 281
+        },
+        {
+          "id": "PL-10-S3",
+          "heading": "Paper records",
+          "start": 297,
+          "end": 374
+        }
+      ],
+      "sha256": "24936532e37a2bbcad99fbbec3fc781eb41c1623d389d3142ef794ca8040e8e2"
+    },
+    {
+      "id": "PL-11",
+      "category": "Business Continuity Policy",
+      "sections": [
+        {
+          "id": "PL-11-S1",
+          "heading": "Critical services",
+          "start": 46,
+          "end": 134
+        },
+        {
+          "id": "PL-11-S2",
+          "heading": "Activation",
+          "start": 147,
+          "end": 279
+        },
+        {
+          "id": "PL-11-S3",
+          "heading": "Exercises",
+          "start": 291,
+          "end": 386
+        }
+      ],
+      "sha256": "817e1e2a74fed4b32c54595759689724a62a8122c49b29c2056d9c48f8ba36a5"
+    },
+    {
+      "id": "PL-12",
+      "category": "Business Continuity Policy",
+      "sections": [
+        {
+          "id": "PL-12-S1",
+          "heading": "Dependencies",
+          "start": 41,
+          "end": 160
+        },
+        {
+          "id": "PL-12-S2",
+          "heading": "Fallback",
+          "start": 171,
+          "end": 290
+        },
+        {
+          "id": "PL-12-S3",
+          "heading": "Exercises",
+          "start": 302,
+          "end": 411
+        }
+      ],
+      "sha256": "9eceba84db7794b1d716f1eb785297fcac110b500ec414f7a87f3ffe70e39585"
+    },
+    {
+      "id": "PL-13",
+      "category": "Disaster Recovery Policy",
+      "sections": [
+        {
+          "id": "PL-13-S1",
+          "heading": "Backup",
+          "start": 33,
+          "end": 136
+        },
+        {
+          "id": "PL-13-S2",
+          "heading": "Recovery",
+          "start": 147,
+          "end": 258
+        },
+        {
+          "id": "PL-13-S3",
+          "heading": "Testing",
+          "start": 268,
+          "end": 335
+        }
+      ],
+      "sha256": "a74ee24d6151f7b8238937828c0c1dc61c8b1795d01a5ee064dba099399483cd"
+    },
+    {
+      "id": "PL-14",
+      "category": "Disaster Recovery Policy",
+      "sections": [
+        {
+          "id": "PL-14-S1",
+          "heading": "Backup selection",
+          "start": 43,
+          "end": 144
+        },
+        {
+          "id": "PL-14-S2",
+          "heading": "Restore procedure",
+          "start": 164,
+          "end": 263
+        },
+        {
+          "id": "PL-14-S3",
+          "heading": "Validation",
+          "start": 276,
+          "end": 388
+        }
+      ],
+      "sha256": "e47658a149b42814edf62a8f4dc34703bf8eebb2f2c9809ff64cd2bd2e659579"
+    },
+    {
+      "id": "PL-15",
+      "category": "Vendor Risk Management Policy",
+      "sections": [
+        {
+          "id": "PL-15-S1",
+          "heading": "Due diligence",
+          "start": 45,
+          "end": 151
+        },
+        {
+          "id": "PL-15-S2",
+          "heading": "Contracting",
+          "start": 165,
+          "end": 266
+        },
+        {
+          "id": "PL-15-S3",
+          "heading": "Reassessment",
+          "start": 281,
+          "end": 362
+        }
+      ],
+      "sha256": "43efcb0ab11f91c51e207a7adb1f7ada0adf3492fc890339de1847d438bc7ad6"
+    },
+    {
+      "id": "PL-16",
+      "category": "Vendor Risk Management Policy",
+      "sections": [
+        {
+          "id": "PL-16-S1",
+          "heading": "Intake",
+          "start": 38,
+          "end": 140
+        },
+        {
+          "id": "PL-16-S2",
+          "heading": "Review",
+          "start": 149,
+          "end": 248
+        },
+        {
+          "id": "PL-16-S3",
+          "heading": "Renewal",
+          "start": 258,
+          "end": 374
+        }
+      ],
+      "sha256": "7b3ec1e620ff7438ceb99df4609284341ab8cf33eaebcf7276b95bbd054ed86e"
+    }
+  ]
+}

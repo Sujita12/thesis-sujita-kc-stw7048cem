@@ -1,0 +1,11 @@
+Access Control Policy
+
+Identity enrollment
+Staff use individually assigned accounts. The service desk verifies the employee record before enrollment.
+
+Privileged accounts
+A named administrator uses a separate privileged identity and authenticates with a hardware key.
+
+Exceptions
+The warehouse's shared scanner account is exempt from individual accounts. The supervisor keeps a shift-level usage record.
+

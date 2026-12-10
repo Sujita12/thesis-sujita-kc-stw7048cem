@@ -1,0 +1,11 @@
+Business Continuity Policy
+
+Critical services
+The continuity lead maintains a list of critical services and estimated maximum outages.
+
+Activation
+The duty manager can invoke the continuity plan when primary operations are unavailable. Notify service owners via the contact tree.
+
+Exercises
+Teams perform a tabletop exercise yearly. The lead records gaps and assigns corrective actions.
+

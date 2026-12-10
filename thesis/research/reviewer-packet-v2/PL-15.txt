@@ -1,0 +1,11 @@
+Vendor Risk Management Policy
+
+Due diligence
+Procurement checks vendor security controls before approval and records the result in the vendor register.
+
+Contracting
+Vendors handling sensitive data must commit to breach notification and data deletion in the contract.
+
+Reassessment
+The vendor owner reassesses high-risk suppliers annually and tracks open actions.
+

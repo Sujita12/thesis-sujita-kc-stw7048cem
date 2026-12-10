@@ -1,0 +1,11 @@
+Information Security Policy
+
+Governance
+The security lead maintains this policy. The executive committee reviews it each year and records decisions.
+
+Risk treatment
+Service owners register material risks and propose treatment options. The security lead presents open high risks to management quarterly.
+
+Related documents
+Incident response and access management are described in separate procedures. Those procedures are outside this extract.
+

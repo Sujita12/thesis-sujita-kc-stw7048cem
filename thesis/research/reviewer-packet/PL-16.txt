@@ -1,0 +1,11 @@
+Vendor Risk Management Policy
+
+Intake
+Teams identify a business owner before buying software. The owner records the vendor and intended use.
+
+Review
+Procurement requests a security questionnaire if a vendor handles employee or customer information.
+
+Renewal
+Low-risk vendors can renew without a new security review. High-risk vendors require manager approval before renewal.
+

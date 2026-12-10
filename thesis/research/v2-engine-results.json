@@ -1,0 +1,2498 @@
+{
+  "reference": "AI-assisted, human-reviewed agreement only",
+  "candidateCases": 59,
+  "excludedDisputes": 5,
+  "unavailableGemini": 0,
+  "requestedModel": "gemini-3.1-flash-lite",
+  "keywordAllAgreed": {
+    "labels": [
+      "Present",
+      "Partial",
+      "Absent",
+      "Insufficient Evidence"
+    ],
+    "matrix": [
+      [
+        9,
+        10,
+        0,
+        1
+      ],
+      [
+        1,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        1,
+        23,
+        0,
+        6
+      ]
+    ],
+    "classes": [
+      {
+        "label": "Present",
+        "support": 20,
+        "tp": 9,
+        "fp": 2,
+        "fn": 11,
+        "falsePositiveRate": 0.05128205128205128,
+        "falseNegativeRate": 0.55,
+        "precision": 0.8181818181818182,
+        "recall": 0.45,
+        "f1": 0.5806451612903226
+      },
+      {
+        "label": "Partial",
+        "support": 7,
+        "tp": 6,
+        "fp": 35,
+        "fn": 1,
+        "falsePositiveRate": 0.6730769230769231,
+        "falseNegativeRate": 0.14285714285714285,
+        "precision": 0.14634146341463414,
+        "recall": 0.8571428571428571,
+        "f1": 0.25
+      },
+      {
+        "label": "Absent",
+        "support": 2,
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 1,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      },
+      {
+        "label": "Insufficient Evidence",
+        "support": 30,
+        "tp": 6,
+        "fp": 1,
+        "fn": 24,
+        "falsePositiveRate": 0.034482758620689655,
+        "falseNegativeRate": 0.8,
+        "precision": 0.8571428571428571,
+        "recall": 0.2,
+        "f1": 0.32432432432432434
+      }
+    ],
+    "accuracy": 0.3559322033898305,
+    "falsePositiveRate": 0.05128205128205128,
+    "falseNegativeRate": 0.55,
+    "citations": 0,
+    "located": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "citationCorrectness": null,
+    "unsupportedClaimRate": null,
+    "reviewedEvidence": null,
+    "macro": {
+      "precision": 0.45541653468482735,
+      "recall": 0.3767857142857143,
+      "f1": 0.28874237140366177
+    },
+    "weighted": {
+      "precision": 0.730547666471602,
+      "recall": 0.3559322033898305,
+      "f1": 0.3914005585684099
+    },
+    "scored": 59,
+    "excluded": {
+      "unreviewed": 0,
+      "unresolved": 0,
+      "outOfScope": 0,
+      "verificationFailed": 0
+    },
+    "total": 59,
+    "convention": "All four coverage classes included in macro; undefined per-class denominators use zero; aggregates are null when no cases are scored."
+  },
+  "pairedKeyword": {
+    "labels": [
+      "Present",
+      "Partial",
+      "Absent",
+      "Insufficient Evidence"
+    ],
+    "matrix": [
+      [
+        9,
+        10,
+        0,
+        1
+      ],
+      [
+        1,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        1,
+        23,
+        0,
+        6
+      ]
+    ],
+    "classes": [
+      {
+        "label": "Present",
+        "support": 20,
+        "tp": 9,
+        "fp": 2,
+        "fn": 11,
+        "falsePositiveRate": 0.05128205128205128,
+        "falseNegativeRate": 0.55,
+        "precision": 0.8181818181818182,
+        "recall": 0.45,
+        "f1": 0.5806451612903226
+      },
+      {
+        "label": "Partial",
+        "support": 7,
+        "tp": 6,
+        "fp": 35,
+        "fn": 1,
+        "falsePositiveRate": 0.6730769230769231,
+        "falseNegativeRate": 0.14285714285714285,
+        "precision": 0.14634146341463414,
+        "recall": 0.8571428571428571,
+        "f1": 0.25
+      },
+      {
+        "label": "Absent",
+        "support": 2,
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 1,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      },
+      {
+        "label": "Insufficient Evidence",
+        "support": 30,
+        "tp": 6,
+        "fp": 1,
+        "fn": 24,
+        "falsePositiveRate": 0.034482758620689655,
+        "falseNegativeRate": 0.8,
+        "precision": 0.8571428571428571,
+        "recall": 0.2,
+        "f1": 0.32432432432432434
+      }
+    ],
+    "accuracy": 0.3559322033898305,
+    "falsePositiveRate": 0.05128205128205128,
+    "falseNegativeRate": 0.55,
+    "citations": 0,
+    "located": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "citationCorrectness": null,
+    "unsupportedClaimRate": null,
+    "reviewedEvidence": null,
+    "macro": {
+      "precision": 0.45541653468482735,
+      "recall": 0.3767857142857143,
+      "f1": 0.28874237140366177
+    },
+    "weighted": {
+      "precision": 0.730547666471602,
+      "recall": 0.3559322033898305,
+      "f1": 0.3914005585684099
+    },
+    "scored": 59,
+    "excluded": {
+      "unreviewed": 0,
+      "unresolved": 0,
+      "outOfScope": 0,
+      "verificationFailed": 0
+    },
+    "total": 59,
+    "convention": "All four coverage classes included in macro; undefined per-class denominators use zero; aggregates are null when no cases are scored."
+  },
+  "pairedGemini": {
+    "labels": [
+      "Present",
+      "Partial",
+      "Absent",
+      "Insufficient Evidence"
+    ],
+    "matrix": [
+      [
+        18,
+        2,
+        0,
+        0
+      ],
+      [
+        3,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        5,
+        1,
+        23
+      ]
+    ],
+    "classes": [
+      {
+        "label": "Present",
+        "support": 20,
+        "tp": 18,
+        "fp": 4,
+        "fn": 2,
+        "falsePositiveRate": 0.10256410256410256,
+        "falseNegativeRate": 0.1,
+        "precision": 0.8181818181818182,
+        "recall": 0.9,
+        "f1": 0.8571428571428571
+      },
+      {
+        "label": "Partial",
+        "support": 7,
+        "tp": 4,
+        "fp": 7,
+        "fn": 3,
+        "falsePositiveRate": 0.1346153846153846,
+        "falseNegativeRate": 0.42857142857142855,
+        "precision": 0.36363636363636365,
+        "recall": 0.5714285714285714,
+        "f1": 0.4444444444444444
+      },
+      {
+        "label": "Absent",
+        "support": 2,
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "falsePositiveRate": 0.017543859649122806,
+        "falseNegativeRate": 0,
+        "precision": 0.6666666666666666,
+        "recall": 1,
+        "f1": 0.8
+      },
+      {
+        "label": "Insufficient Evidence",
+        "support": 30,
+        "tp": 23,
+        "fp": 0,
+        "fn": 7,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0.23333333333333334,
+        "precision": 1,
+        "recall": 0.7666666666666667,
+        "f1": 0.8679245283018868
+      }
+    ],
+    "accuracy": 0.7966101694915254,
+    "falsePositiveRate": 0.10256410256410256,
+    "falseNegativeRate": 0.1,
+    "citations": 0,
+    "located": 0,
+    "claims": 0,
+    "unsupported": 0,
+    "citationCorrectness": null,
+    "unsupportedClaimRate": null,
+    "reviewedEvidence": null,
+    "macro": {
+      "precision": 0.7121212121212122,
+      "recall": 0.8095238095238095,
+      "f1": 0.7423779574722971
+    },
+    "weighted": {
+      "precision": 0.8515665125834617,
+      "recall": 0.7966101694915254,
+      "f1": 0.8117237983563537
+    },
+    "scored": 59,
+    "excluded": {
+      "unreviewed": 0,
+      "unresolved": 0,
+      "outOfScope": 0,
+      "verificationFailed": 0
+    },
+    "total": 59,
+    "convention": "All four coverage classes included in macro; undefined per-class denominators use zero; aggregates are null when no cases are scored."
+  },
+  "reviewedAdjudication": {
+    "reference": "AI-assisted, human-reviewed agreement plus human-reviewed AI adjudications",
+    "candidateCases": 62,
+    "excludedUnresolved": 2,
+    "unavailableGemini": 0,
+    "keywordAllReviewed": {
+      "labels": [
+        "Present",
+        "Partial",
+        "Absent",
+        "Insufficient Evidence"
+      ],
+      "matrix": [
+        [
+          9,
+          10,
+          0,
+          1
+        ],
+        [
+          3,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          23,
+          0,
+          6
+        ]
+      ],
+      "classes": [
+        {
+          "label": "Present",
+          "support": 20,
+          "tp": 9,
+          "fp": 4,
+          "fn": 11,
+          "falsePositiveRate": 0.09523809523809523,
+          "falseNegativeRate": 0.55,
+          "precision": 0.6923076923076923,
+          "recall": 0.45,
+          "f1": 0.5454545454545454
+        },
+        {
+          "label": "Partial",
+          "support": 10,
+          "tp": 7,
+          "fp": 35,
+          "fn": 3,
+          "falsePositiveRate": 0.6730769230769231,
+          "falseNegativeRate": 0.3,
+          "precision": 0.16666666666666666,
+          "recall": 0.7,
+          "f1": 0.2692307692307692
+        },
+        {
+          "label": "Absent",
+          "support": 2,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "falsePositiveRate": 0,
+          "falseNegativeRate": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "label": "Insufficient Evidence",
+          "support": 30,
+          "tp": 6,
+          "fp": 1,
+          "fn": 24,
+          "falsePositiveRate": 0.03125,
+          "falseNegativeRate": 0.8,
+          "precision": 0.8571428571428571,
+          "recall": 0.2,
+          "f1": 0.32432432432432434
+        }
+      ],
+      "accuracy": 0.3548387096774194,
+      "falsePositiveRate": 0.09523809523809523,
+      "falseNegativeRate": 0.55,
+      "citations": 0,
+      "located": 0,
+      "claims": 0,
+      "unsupported": 0,
+      "citationCorrectness": null,
+      "unsupportedClaimRate": null,
+      "reviewedEvidence": null,
+      "macro": {
+        "precision": 0.429029304029304,
+        "recall": 0.33749999999999997,
+        "f1": 0.28475240975240973
+      },
+      "weighted": {
+        "precision": 0.6649533262436488,
+        "recall": 0.3548387096774194,
+        "f1": 0.37630852146981175
+      },
+      "scored": 62,
+      "excluded": {
+        "unreviewed": 0,
+        "unresolved": 0,
+        "outOfScope": 0,
+        "verificationFailed": 0
+      },
+      "total": 62,
+      "convention": "All four coverage classes included in macro; undefined per-class denominators use zero; aggregates are null when no cases are scored."
+    },
+    "pairedKeyword": {
+      "labels": [
+        "Present",
+        "Partial",
+        "Absent",
+        "Insufficient Evidence"
+      ],
+      "matrix": [
+        [
+          9,
+          10,
+          0,
+          1
+        ],
+        [
+          3,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          23,
+          0,
+          6
+        ]
+      ],
+      "classes": [
+        {
+          "label": "Present",
+          "support": 20,
+          "tp": 9,
+          "fp": 4,
+          "fn": 11,
+          "falsePositiveRate": 0.09523809523809523,
+          "falseNegativeRate": 0.55,
+          "precision": 0.6923076923076923,
+          "recall": 0.45,
+          "f1": 0.5454545454545454
+        },
+        {
+          "label": "Partial",
+          "support": 10,
+          "tp": 7,
+          "fp": 35,
+          "fn": 3,
+          "falsePositiveRate": 0.6730769230769231,
+          "falseNegativeRate": 0.3,
+          "precision": 0.16666666666666666,
+          "recall": 0.7,
+          "f1": 0.2692307692307692
+        },
+        {
+          "label": "Absent",
+          "support": 2,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "falsePositiveRate": 0,
+          "falseNegativeRate": 1,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        {
+          "label": "Insufficient Evidence",
+          "support": 30,
+          "tp": 6,
+          "fp": 1,
+          "fn": 24,
+          "falsePositiveRate": 0.03125,
+          "falseNegativeRate": 0.8,
+          "precision": 0.8571428571428571,
+          "recall": 0.2,
+          "f1": 0.32432432432432434
+        }
+      ],
+      "accuracy": 0.3548387096774194,
+      "falsePositiveRate": 0.09523809523809523,
+      "falseNegativeRate": 0.55,
+      "citations": 0,
+      "located": 0,
+      "claims": 0,
+      "unsupported": 0,
+      "citationCorrectness": null,
+      "unsupportedClaimRate": null,
+      "reviewedEvidence": null,
+      "macro": {
+        "precision": 0.429029304029304,
+        "recall": 0.33749999999999997,
+        "f1": 0.28475240975240973
+      },
+      "weighted": {
+        "precision": 0.6649533262436488,
+        "recall": 0.3548387096774194,
+        "f1": 0.37630852146981175
+      },
+      "scored": 62,
+      "excluded": {
+        "unreviewed": 0,
+        "unresolved": 0,
+        "outOfScope": 0,
+        "verificationFailed": 0
+      },
+      "total": 62,
+      "convention": "All four coverage classes included in macro; undefined per-class denominators use zero; aggregates are null when no cases are scored."
+    },
+    "pairedGemini": {
+      "labels": [
+        "Present",
+        "Partial",
+        "Absent",
+        "Insufficient Evidence"
+      ],
+      "matrix": [
+        [
+          18,
+          2,
+          0,
+          0
+        ],
+        [
+          6,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          5,
+          1,
+          23
+        ]
+      ],
+      "classes": [
+        {
+          "label": "Present",
+          "support": 20,
+          "tp": 18,
+          "fp": 7,
+          "fn": 2,
+          "falsePositiveRate": 0.16666666666666666,
+          "falseNegativeRate": 0.1,
+          "precision": 0.72,
+          "recall": 0.9,
+          "f1": 0.8
+        },
+        {
+          "label": "Partial",
+          "support": 10,
+          "tp": 4,
+          "fp": 7,
+          "fn": 6,
+          "falsePositiveRate": 0.1346153846153846,
+          "falseNegativeRate": 0.6,
+          "precision": 0.36363636363636365,
+          "recall": 0.4,
+          "f1": 0.38095238095238093
+        },
+        {
+          "label": "Absent",
+          "support": 2,
+          "tp": 2,
+          "fp": 1,
+          "fn": 0,
+          "falsePositiveRate": 0.016666666666666666,
+          "falseNegativeRate": 0,
+          "precision": 0.6666666666666666,
+          "recall": 1,
+          "f1": 0.8
+        },
+        {
+          "label": "Insufficient Evidence",
+          "support": 30,
+          "tp": 23,
+          "fp": 0,
+          "fn": 7,
+          "falsePositiveRate": 0,
+          "falseNegativeRate": 0.23333333333333334,
+          "precision": 1,
+          "recall": 0.7666666666666667,
+          "f1": 0.8679245283018868
+        }
+      ],
+      "accuracy": 0.7580645161290323,
+      "falsePositiveRate": 0.16666666666666666,
+      "falseNegativeRate": 0.1,
+      "citations": 0,
+      "located": 0,
+      "claims": 0,
+      "unsupported": 0,
+      "citationCorrectness": null,
+      "unsupportedClaimRate": null,
+      "reviewedEvidence": null,
+      "macro": {
+        "precision": 0.6875757575757575,
+        "recall": 0.7666666666666666,
+        "f1": 0.712219227313567
+      },
+      "weighted": {
+        "precision": 0.7962854349951124,
+        "recall": 0.7580645161290323,
+        "f1": 0.7652783815900068
+      },
+      "scored": 62,
+      "excluded": {
+        "unreviewed": 0,
+        "unresolved": 0,
+        "outOfScope": 0,
+        "verificationFailed": 0
+      },
+      "total": 62,
+      "convention": "All four coverage classes included in macro; undefined per-class denominators use zero; aggregates are null when no cases are scored."
+    }
+  },
+  "predictions": [
+    {
+      "documentId": "PL-01",
+      "checkId": "AC01",
+      "keyword": "Partial",
+      "gemini": "Insufficient Evidence",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [],
+      "error": null
+    },
+    {
+      "documentId": "PL-01",
+      "checkId": "AC02",
+      "keyword": "Partial",
+      "gemini": "Present",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-01",
+          "sourceId": "PL-01",
+          "sectionId": "PL-01-b864ab3a751fd711",
+          "page": null,
+          "section": null,
+          "text": "Access provisioning\nSystem owners approve access requests against job responsibilities. The help desk keeps the approval in the service ticket.",
+          "start": 23,
+          "end": 166,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "System owners approve access requests against job responsibilities.",
+              "start": 43,
+              "end": 110,
+              "sourceChunkId": "PL-01-b864ab3a751fd711",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "System owners approve access requests against job responsibilities.",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-01",
+      "checkId": "AC03",
+      "keyword": "Partial",
+      "gemini": "Insufficient Evidence",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [],
+      "error": null
+    },
+    {
+      "documentId": "PL-01",
+      "checkId": "AC04",
+      "keyword": "Partial",
+      "gemini": "Present",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-01",
+          "sourceId": "PL-01",
+          "sectionId": "PL-01-71979c00222c9dbc",
+          "page": null,
+          "section": null,
+          "text": "Review and removal\nManagers review production access each quarter. The identity team removes access by the end of a departing employee's final day.",
+          "start": 168,
+          "end": 315,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "Managers review production access each quarter.",
+              "start": 187,
+              "end": 234,
+              "sourceChunkId": "PL-01-71979c00222c9dbc",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "Managers review production access each quarter.",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-01",
+      "checkId": "AC05",
+      "keyword": "Partial",
+      "gemini": "Partial",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-01",
+          "sourceId": "PL-01",
+          "sectionId": "PL-01-71979c00222c9dbc",
+          "page": null,
+          "section": null,
+          "text": "Review and removal\nManagers review production access each quarter. The identity team removes access by the end of a departing employee's final day.",
+          "start": 168,
+          "end": 315,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "The identity team removes access by the end of a departing employee's final day.",
+              "start": 235,
+              "end": 315,
+              "sourceChunkId": "PL-01-71979c00222c9dbc",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "The identity team removes access by the end of a departing employee's final day.",
+              "relationship": "Partially Supports",
+              "criterionIds": [],
+              "partialCriterionIds": [
+                "coverage"
+              ],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-01",
+      "checkId": "AC06",
+      "keyword": "Partial",
+      "gemini": "Insufficient Evidence",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [],
+      "error": null
+    },
+    {
+      "documentId": "PL-02",
+      "checkId": "AC01",
+      "keyword": "Partial",
+      "gemini": "Present",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-02",
+          "sourceId": "PL-02",
+          "sectionId": "PL-02-7aa2ec159b67aab1",
+          "page": null,
+          "section": null,
+          "text": "Identity enrollment\nStaff use individually assigned accounts. The service desk verifies the employee record before enrollment.",
+          "start": 23,
+          "end": 149,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "The service desk verifies the employee record before enrollment.",
+              "start": 85,
+              "end": 149,
+              "sourceChunkId": "PL-02-7aa2ec159b67aab1",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "The service desk verifies the employee record before enrollment.",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-02",
+      "checkId": "AC02",
+      "keyword": "Partial",
+      "gemini": "Insufficient Evidence",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [],
+      "error": null
+    },
+    {
+      "documentId": "PL-02",
+      "checkId": "AC03",
+      "keyword": "Insufficient Evidence",
+      "gemini": "Insufficient Evidence",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [],
+      "error": null
+    },
+    {
+      "documentId": "PL-02",
+      "checkId": "AC04",
+      "keyword": "Partial",
+      "gemini": "Insufficient Evidence",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [],
+      "error": null
+    },
+    {
+      "documentId": "PL-02",
+      "checkId": "AC05",
+      "keyword": "Partial",
+      "gemini": "Insufficient Evidence",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [],
+      "error": null
+    },
+    {
+      "documentId": "PL-02",
+      "checkId": "AC06",
+      "keyword": "Partial",
+      "gemini": "Partial",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-02",
+          "sourceId": "PL-02",
+          "sectionId": "PL-02-2b0581e273a29800",
+          "page": null,
+          "section": null,
+          "text": "Privileged accounts\nA named administrator uses a separate privileged identity and authenticates with a hardware key.",
+          "start": 151,
+          "end": 267,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "A named administrator uses a separate privileged identity and authenticates with a hardware key.",
+              "start": 171,
+              "end": 267,
+              "sourceChunkId": "PL-02-2b0581e273a29800",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "A named administrator uses a separate privileged identity and authenticates with a hardware key.",
+              "relationship": "Partially Supports",
+              "criterionIds": [],
+              "partialCriterionIds": [
+                "coverage"
+              ],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-03",
+      "checkId": "IS01",
+      "keyword": "Partial",
+      "gemini": "Present",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-03",
+          "sourceId": "PL-03",
+          "sectionId": "PL-03-b180ff575606ce50",
+          "page": null,
+          "section": null,
+          "text": "Governance\nThe security lead maintains this policy. The executive committee reviews it each year and records decisions.",
+          "start": 29,
+          "end": 148,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "The security lead maintains this policy. The executive committee reviews it each year and records decisions.",
+              "start": 40,
+              "end": 148,
+              "sourceChunkId": "PL-03-b180ff575606ce50",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "The security lead maintains this policy. The executive committee reviews it each year and records decisions.",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-03",
+      "checkId": "IS02",
+      "keyword": "Partial",
+      "gemini": "Present",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-03",
+          "sourceId": "PL-03",
+          "sectionId": "PL-03-b180ff575606ce50",
+          "page": null,
+          "section": null,
+          "text": "Governance\nThe security lead maintains this policy. The executive committee reviews it each year and records decisions.",
+          "start": 29,
+          "end": 148,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "The security lead maintains this policy.",
+              "start": 40,
+              "end": 80,
+              "sourceChunkId": "PL-03-b180ff575606ce50",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "The security lead maintains this policy.",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        },
+        {
+          "documentId": "PL-03",
+          "sourceId": "PL-03",
+          "sectionId": "PL-03-3889663a02170a0c",
+          "page": null,
+          "section": null,
+          "text": "Risk treatment\nService owners register material risks and propose treatment options. The security lead presents open high risks to management quarterly.",
+          "start": 150,
+          "end": 302,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "Service owners register material risks and propose treatment options.",
+              "start": 165,
+              "end": 234,
+              "sourceChunkId": "PL-03-3889663a02170a0c",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "Service owners register material risks and propose treatment options.",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-03",
+      "checkId": "IS03",
+      "keyword": "Present",
+      "gemini": "Present",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-03",
+          "sourceId": "PL-03",
+          "sectionId": "PL-03-3889663a02170a0c",
+          "page": null,
+          "section": null,
+          "text": "Risk treatment\nService owners register material risks and propose treatment options. The security lead presents open high risks to management quarterly.",
+          "start": 150,
+          "end": 302,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "Service owners register material risks and propose treatment options.",
+              "start": 165,
+              "end": 234,
+              "sourceChunkId": "PL-03-3889663a02170a0c",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "Service owners register material risks and propose treatment options.",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-03",
+      "checkId": "IS04",
+      "keyword": "Partial",
+      "gemini": "Insufficient Evidence",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [],
+      "error": null
+    },
+    {
+      "documentId": "PL-03",
+      "checkId": "IS05",
+      "keyword": "Partial",
+      "gemini": "Insufficient Evidence",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [],
+      "error": null
+    },
+    {
+      "documentId": "PL-04",
+      "checkId": "IS01",
+      "keyword": "Insufficient Evidence",
+      "gemini": "Insufficient Evidence",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [],
+      "error": null
+    },
+    {
+      "documentId": "PL-04",
+      "checkId": "IS02",
+      "keyword": "Partial",
+      "gemini": "Present",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-04",
+          "sourceId": "PL-04",
+          "sectionId": "PL-04-cc8bb9a42714aeb2",
+          "page": null,
+          "section": null,
+          "text": "Accountability\nEvery service has an owner responsible for keeping its security controls documented.",
+          "start": 29,
+          "end": 128,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "Every service has an owner responsible for keeping its security controls documented.",
+              "start": 44,
+              "end": 128,
+              "sourceChunkId": "PL-04-cc8bb9a42714aeb2",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "Every service has an owner responsible for keeping its security controls documented.",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        },
+        {
+          "documentId": "PL-04",
+          "sourceId": "PL-04",
+          "sectionId": "PL-04-ad9b04b46ec67023",
+          "page": null,
+          "section": null,
+          "text": "Monitoring\nThe operations team monitors alerts during business hours. Overnight alerts queue until the next staffed shift.",
+          "start": 130,
+          "end": 252,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "The operations team monitors alerts during business hours.",
+              "start": 141,
+              "end": 199,
+              "sourceChunkId": "PL-04-ad9b04b46ec67023",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "The operations team monitors alerts during business hours.",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-04",
+      "checkId": "IS03",
+      "keyword": "Partial",
+      "gemini": "Insufficient Evidence",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [],
+      "error": null
+    },
+    {
+      "documentId": "PL-04",
+      "checkId": "IS04",
+      "keyword": "Partial",
+      "gemini": "Present",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-04",
+          "sourceId": "PL-04",
+          "sectionId": "PL-04-ad9b04b46ec67023",
+          "page": null,
+          "section": null,
+          "text": "Monitoring\nThe operations team monitors alerts during business hours. Overnight alerts queue until the next staffed shift.",
+          "start": 130,
+          "end": 252,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "The operations team monitors alerts during business hours. Overnight alerts queue until the next staffed shift.",
+              "start": 141,
+              "end": 252,
+              "sourceChunkId": "PL-04-ad9b04b46ec67023",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "The operations team monitors alerts during business hours. Overnight alerts queue until the next staffed shift.",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-04",
+      "checkId": "IS05",
+      "keyword": "Present",
+      "gemini": "Present",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-04",
+          "sourceId": "PL-04",
+          "sectionId": "PL-04-f16f15913e6051cc",
+          "page": null,
+          "section": null,
+          "text": "Training\nEmployees receive a security briefing during onboarding. Refresher training is encouraged when workload allows.",
+          "start": 254,
+          "end": 374,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "Employees receive a security briefing during onboarding.",
+              "start": 263,
+              "end": 319,
+              "sourceChunkId": "PL-04-f16f15913e6051cc",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "Employees receive a security briefing during onboarding.",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-05",
+      "checkId": "IR01",
+      "keyword": "Present",
+      "gemini": "Present",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-05",
+          "sourceId": "PL-05",
+          "sectionId": "PL-05-efaad092f7153f7b",
+          "page": null,
+          "section": null,
+          "text": "Reporting\nStaff report suspected incidents to the operations hotline. The on-call analyst records time and affected systems.",
+          "start": 26,
+          "end": 150,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "Staff report suspected incidents to the operations hotline.",
+              "start": 36,
+              "end": 95,
+              "sourceChunkId": "PL-05-efaad092f7153f7b",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "Staff report suspected incidents to the operations hotline.",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-05",
+      "checkId": "IR02",
+      "keyword": "Partial",
+      "gemini": "Present",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-05",
+          "sourceId": "PL-05",
+          "sectionId": "PL-05-efaad092f7153f7b",
+          "page": null,
+          "section": null,
+          "text": "Reporting\nStaff report suspected incidents to the operations hotline. The on-call analyst records time and affected systems.",
+          "start": 26,
+          "end": 150,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "The on-call analyst records time and affected systems.",
+              "start": 96,
+              "end": 150,
+              "sourceChunkId": "PL-05-efaad092f7153f7b",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "The on-call analyst records time and affected systems.",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-05",
+      "checkId": "IR03",
+      "keyword": "Partial",
+      "gemini": "Insufficient Evidence",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [],
+      "error": null
+    },
+    {
+      "documentId": "PL-05",
+      "checkId": "IR04",
+      "keyword": "Present",
+      "gemini": "Present",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-05",
+          "sourceId": "PL-05",
+          "sectionId": "PL-05-31c335ec02acc241",
+          "page": null,
+          "section": null,
+          "text": "Escalation\nIf customer information may be affected, the incident lead alerts legal and privacy teams within one hour of triage.",
+          "start": 152,
+          "end": 279,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "If customer information may be affected, the incident lead alerts legal and privacy teams within one hour of triage.",
+              "start": 163,
+              "end": 279,
+              "sourceChunkId": "PL-05-31c335ec02acc241",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "If customer information may be affected, the incident lead alerts legal and privacy teams within one hour of triage.",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-05",
+      "checkId": "IR05",
+      "keyword": "Present",
+      "gemini": "Present",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-05",
+          "sourceId": "PL-05",
+          "sectionId": "PL-05-39fac31013503dbe",
+          "page": null,
+          "section": null,
+          "text": "Closure\nThe lead documents containment and recovery. A lessons-learned meeting is required for major incidents.",
+          "start": 281,
+          "end": 392,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "A lessons-learned meeting is required for major incidents.",
+              "start": 334,
+              "end": 392,
+              "sourceChunkId": "PL-05-39fac31013503dbe",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "A lessons-learned meeting is required for major incidents.",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-06",
+      "checkId": "IR01",
+      "keyword": "Partial",
+      "gemini": "Present",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-06",
+          "sourceId": "PL-06",
+          "sectionId": "PL-06-7b82eca8b20e3d89",
+          "page": null,
+          "section": null,
+          "text": "Signal intake\nCustomer support forwards suspicious messages to IT. IT keeps an incident mailbox.",
+          "start": 26,
+          "end": 122,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "Customer support forwards suspicious messages to IT. IT keeps an incident mailbox.",
+              "start": 40,
+              "end": 122,
+              "sourceChunkId": "PL-06-7b82eca8b20e3d89",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "Customer support forwards suspicious messages to IT. IT keeps an incident mailbox.",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-06",
+      "checkId": "IR02",
+      "keyword": "Insufficient Evidence",
+      "gemini": "Partial",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-06",
+          "sourceId": "PL-06",
+          "sectionId": "PL-06-40b298451c649904",
+          "page": null,
+          "section": null,
+          "text": "Response\nThe support manager decides who should investigate. Temporary isolation is allowed when business services are at risk.",
+          "start": 124,
+          "end": 251,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "The support manager decides who should investigate.",
+              "start": 133,
+              "end": 184,
+              "sourceChunkId": "PL-06-40b298451c649904",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "The support manager decides who should investigate.",
+              "relationship": "Partially Supports",
+              "criterionIds": [],
+              "partialCriterionIds": [
+                "coverage"
+              ],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-06",
+      "checkId": "IR03",
+      "keyword": "Insufficient Evidence",
+      "gemini": "Partial",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-06",
+          "sourceId": "PL-06",
+          "sectionId": "PL-06-40b298451c649904",
+          "page": null,
+          "section": null,
+          "text": "Response\nThe support manager decides who should investigate. Temporary isolation is allowed when business services are at risk.",
+          "start": 124,
+          "end": 251,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "Temporary isolation is allowed when business services are at risk.",
+              "start": 185,
+              "end": 251,
+              "sourceChunkId": "PL-06-40b298451c649904",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "Temporary isolation is allowed when business services are at risk.",
+              "relationship": "Partially Supports",
+              "criterionIds": [],
+              "partialCriterionIds": [
+                "coverage"
+              ],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-06",
+      "checkId": "IR04",
+      "keyword": "Partial",
+      "gemini": "Insufficient Evidence",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [],
+      "error": null
+    },
+    {
+      "documentId": "PL-06",
+      "checkId": "IR05",
+      "keyword": "Partial",
+      "gemini": "Absent",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-06",
+          "sourceId": "PL-06",
+          "sectionId": "PL-06-338e252342c9d125",
+          "page": null,
+          "section": null,
+          "text": "Review\nThere is currently no formal post-incident review. Teams may discuss incidents at their weekly meeting.",
+          "start": 253,
+          "end": 363,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "There is currently no formal post-incident review.",
+              "start": 260,
+              "end": 310,
+              "sourceChunkId": "PL-06-338e252342c9d125",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "There is currently no formal post-incident review.",
+              "relationship": "Contradicts",
+              "criterionIds": [],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": [
+                "coverage"
+              ]
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-07",
+      "checkId": "AU01",
+      "keyword": "Present",
+      "gemini": "Present",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-07",
+          "sourceId": "PL-07",
+          "sectionId": "PL-07-d07ac386c45d568b",
+          "page": null,
+          "section": null,
+          "text": "Work accounts\nStaff may use work accounts only for authorized duties. Passwords must not be shared with colleagues.",
+          "start": 23,
+          "end": 138,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "Staff may use work accounts only for authorized duties.",
+              "start": 37,
+              "end": 92,
+              "sourceChunkId": "PL-07-d07ac386c45d568b",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "Staff may use work accounts only for authorized duties.",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-07",
+      "checkId": "AU02",
+      "keyword": "Present",
+      "gemini": "Present",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-07",
+          "sourceId": "PL-07",
+          "sectionId": "PL-07-20525d1094f5c2a4",
+          "page": null,
+          "section": null,
+          "text": "Information transfer\nUse approved company storage for customer information. Sending customer records to a personal mailbox is prohibited.",
+          "start": 140,
+          "end": 277,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "Use approved company storage for customer information. Sending customer records to a personal mailbox is prohibited.",
+              "start": 161,
+              "end": 277,
+              "sourceChunkId": "PL-07-20525d1094f5c2a4",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "Use approved company storage for customer information. Sending customer records to a personal mailbox is prohibited.",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-07",
+      "checkId": "AU03",
+      "keyword": "Insufficient Evidence",
+      "gemini": "Insufficient Evidence",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [],
+      "error": null
+    },
+    {
+      "documentId": "PL-08",
+      "checkId": "AU01",
+      "keyword": "Partial",
+      "gemini": "Insufficient Evidence",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [],
+      "error": null
+    },
+    {
+      "documentId": "PL-08",
+      "checkId": "AU02",
+      "keyword": "Partial",
+      "gemini": "Insufficient Evidence",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [],
+      "error": null
+    },
+    {
+      "documentId": "PL-08",
+      "checkId": "AU03",
+      "keyword": "Present",
+      "gemini": "Partial",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-08",
+          "sourceId": "PL-08",
+          "sectionId": "PL-08-022f73cd29076706",
+          "page": null,
+          "section": null,
+          "text": "Software\nAsk the service desk before installing unapproved software. Approved tools appear in the internal catalog.",
+          "start": 103,
+          "end": 218,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "Ask the service desk before installing unapproved software.",
+              "start": 112,
+              "end": 171,
+              "sourceChunkId": "PL-08-022f73cd29076706",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "Ask the service desk before installing unapproved software.",
+              "relationship": "Partially Supports",
+              "criterionIds": [],
+              "partialCriterionIds": [
+                "coverage"
+              ],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-09",
+      "checkId": "DP01",
+      "keyword": "Present",
+      "gemini": "Present",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-09",
+          "sourceId": "PL-09",
+          "sectionId": "PL-09-3436bc1791daa2ea",
+          "page": null,
+          "section": null,
+          "text": "Data classification\nThe data owner records whether a dataset is public, internal, or restricted before it is shared.",
+          "start": 24,
+          "end": 140,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "The data owner records whether a dataset is public, internal, or restricted before it is shared.",
+              "start": 44,
+              "end": 140,
+              "sourceChunkId": "PL-09-3436bc1791daa2ea",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "The data owner records whether a dataset is public, internal, or restricted before it is shared.",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-09",
+      "checkId": "DP02",
+      "keyword": "Partial",
+      "gemini": "Present",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-09",
+          "sourceId": "PL-09",
+          "sectionId": "PL-09-eb3cd5289e1b0e10",
+          "page": null,
+          "section": null,
+          "text": "Storage and transmission\nRestricted records must be encrypted at rest and in transit. Exceptions require written approval from Security.",
+          "start": 142,
+          "end": 278,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "Restricted records must be encrypted at rest",
+              "start": 167,
+              "end": 211,
+              "sourceChunkId": "PL-09-eb3cd5289e1b0e10",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "Restricted records must be encrypted at rest",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-09",
+      "checkId": "DP03",
+      "keyword": "Partial",
+      "gemini": "Present",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-09",
+          "sourceId": "PL-09",
+          "sectionId": "PL-09-eb3cd5289e1b0e10",
+          "page": null,
+          "section": null,
+          "text": "Storage and transmission\nRestricted records must be encrypted at rest and in transit. Exceptions require written approval from Security.",
+          "start": 142,
+          "end": 278,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "Restricted records must be encrypted at rest and in transit.",
+              "start": 167,
+              "end": 227,
+              "sourceChunkId": "PL-09-eb3cd5289e1b0e10",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "Restricted records must be encrypted at rest and in transit.",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-09",
+      "checkId": "DP04",
+      "keyword": "Partial",
+      "gemini": "Partial",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-09",
+          "sourceId": "PL-09",
+          "sectionId": "PL-09-9413368163734d56",
+          "page": null,
+          "section": null,
+          "text": "Disposal\nDelete expired records using the approved deletion workflow. Legal holds suspend normal deletion.",
+          "start": 280,
+          "end": 386,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "Delete expired records using the approved deletion workflow.",
+              "start": 289,
+              "end": 349,
+              "sourceChunkId": "PL-09-9413368163734d56",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "Delete expired records using the approved deletion workflow.",
+              "relationship": "Partially Supports",
+              "criterionIds": [],
+              "partialCriterionIds": [
+                "coverage"
+              ],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-10",
+      "checkId": "DP01",
+      "keyword": "Partial",
+      "gemini": "Insufficient Evidence",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [],
+      "error": null
+    },
+    {
+      "documentId": "PL-10",
+      "checkId": "DP02",
+      "keyword": "Partial",
+      "gemini": "Insufficient Evidence",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [],
+      "error": null
+    },
+    {
+      "documentId": "PL-10",
+      "checkId": "DP03",
+      "keyword": "Partial",
+      "gemini": "Insufficient Evidence",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [],
+      "error": null
+    },
+    {
+      "documentId": "PL-10",
+      "checkId": "DP04",
+      "keyword": "Insufficient Evidence",
+      "gemini": "Absent",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-10",
+          "sourceId": "PL-10",
+          "sectionId": "PL-10-f51f9b4a64e74859",
+          "page": null,
+          "section": null,
+          "text": "Local copies\nWorking copies may remain on managed laptops until the project ends. This section gives no fixed deletion deadline.",
+          "start": 153,
+          "end": 281,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "This section gives no fixed deletion deadline.",
+              "start": 235,
+              "end": 281,
+              "sourceChunkId": "PL-10-f51f9b4a64e74859",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "This section gives no fixed deletion deadline.",
+              "relationship": "Contradicts",
+              "criterionIds": [],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": [
+                "coverage"
+              ]
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-11",
+      "checkId": "BC01",
+      "keyword": "Partial",
+      "gemini": "Partial",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-11",
+          "sourceId": "PL-11",
+          "sectionId": "PL-11-258479271a2de505",
+          "page": null,
+          "section": null,
+          "text": "Critical services\nThe continuity lead maintains a list of critical services and estimated maximum outages.",
+          "start": 28,
+          "end": 134,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "The continuity lead maintains a list of critical services and estimated maximum outages.",
+              "start": 46,
+              "end": 134,
+              "sourceChunkId": "PL-11-258479271a2de505",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "The continuity lead maintains a list of critical services and estimated maximum outages.",
+              "relationship": "Partially Supports",
+              "criterionIds": [],
+              "partialCriterionIds": [
+                "coverage"
+              ],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-11",
+      "checkId": "BC02",
+      "keyword": "Partial",
+      "gemini": "Insufficient Evidence",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [],
+      "error": null
+    },
+    {
+      "documentId": "PL-11",
+      "checkId": "BC03",
+      "keyword": "Partial",
+      "gemini": "Present",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-11",
+          "sourceId": "PL-11",
+          "sectionId": "PL-11-223638f31e1f0cd8",
+          "page": null,
+          "section": null,
+          "text": "Exercises\nTeams perform a tabletop exercise yearly. The lead records gaps and assigns corrective actions.",
+          "start": 281,
+          "end": 386,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "Teams perform a tabletop exercise yearly. The lead records gaps and assigns corrective actions.",
+              "start": 291,
+              "end": 386,
+              "sourceChunkId": "PL-11-223638f31e1f0cd8",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "Teams perform a tabletop exercise yearly. The lead records gaps and assigns corrective actions.",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-12",
+      "checkId": "BC01",
+      "keyword": "Partial",
+      "gemini": "Insufficient Evidence",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [],
+      "error": null
+    },
+    {
+      "documentId": "PL-12",
+      "checkId": "BC02",
+      "keyword": "Insufficient Evidence",
+      "gemini": "Present",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-12",
+          "sourceId": "PL-12",
+          "sectionId": "PL-12-1ca8c19c13ee94bc",
+          "page": null,
+          "section": null,
+          "text": "Dependencies\nThe warehouse relies on a regional courier and an internal dispatch system. Supervisors maintain their contact details.",
+          "start": 28,
+          "end": 160,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "The warehouse relies on a regional courier and an internal dispatch system.",
+              "start": 41,
+              "end": 116,
+              "sourceChunkId": "PL-12-1ca8c19c13ee94bc",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "The warehouse relies on a regional courier and an internal dispatch system.",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        },
+        {
+          "documentId": "PL-12",
+          "sourceId": "PL-12",
+          "sectionId": "PL-12-ca5e38371ae0fa75",
+          "page": null,
+          "section": null,
+          "text": "Fallback\nIf dispatch is unavailable, print manual manifests using the previous day's template and reconcile them after recovery.",
+          "start": 162,
+          "end": 290,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "If dispatch is unavailable, print manual manifests using the previous day's template and reconcile them after recovery.",
+              "start": 171,
+              "end": 290,
+              "sourceChunkId": "PL-12-ca5e38371ae0fa75",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "If dispatch is unavailable, print manual manifests using the previous day's template and reconcile them after recovery.",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-12",
+      "checkId": "BC03",
+      "keyword": "Partial",
+      "gemini": "Partial",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-12",
+          "sourceId": "PL-12",
+          "sectionId": "PL-12-e012264f2c0a6b51",
+          "page": null,
+          "section": null,
+          "text": "Exercises\nNo continuity exercise is scheduled for this year. Managers may review the procedure during routine meetings.",
+          "start": 292,
+          "end": 411,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "Managers may review the procedure during routine meetings.",
+              "start": 353,
+              "end": 411,
+              "sourceChunkId": "PL-12-e012264f2c0a6b51",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "Managers may review the procedure during routine meetings.",
+              "relationship": "Partially Supports",
+              "criterionIds": [],
+              "partialCriterionIds": [
+                "coverage"
+              ],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-13",
+      "checkId": "DR01",
+      "keyword": "Partial",
+      "gemini": "Present",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-13",
+          "sourceId": "PL-13",
+          "sectionId": "PL-13-25d49374eb3a3edf",
+          "page": null,
+          "section": null,
+          "text": "Backup\nThe platform team creates daily backups of production databases and stores a copy in a separate region.",
+          "start": 26,
+          "end": 136,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "The platform team creates daily backups of production databases",
+              "start": 33,
+              "end": 96,
+              "sourceChunkId": "PL-13-25d49374eb3a3edf",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "The platform team creates daily backups of production databases",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-13",
+      "checkId": "DR02",
+      "keyword": "Partial",
+      "gemini": "Present",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-13",
+          "sourceId": "PL-13",
+          "sectionId": "PL-13-d501e374d97a3717",
+          "page": null,
+          "section": null,
+          "text": "Recovery\nTier-one database recovery has a four-hour target. Operators follow the recovery runbook and record deviations.",
+          "start": 138,
+          "end": 258,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "Tier-one database recovery has a four-hour target",
+              "start": 147,
+              "end": 196,
+              "sourceChunkId": "PL-13-d501e374d97a3717",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "Tier-one database recovery has a four-hour target",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-13",
+      "checkId": "DR03",
+      "keyword": "Partial",
+      "gemini": "Present",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-13",
+          "sourceId": "PL-13",
+          "sectionId": "PL-13-ce32150ba60b1cd9",
+          "page": null,
+          "section": null,
+          "text": "Testing\nRestore a sample database quarterly and retain a dated test record.",
+          "start": 260,
+          "end": 335,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "Restore a sample database quarterly and retain a dated test record",
+              "start": 268,
+              "end": 334,
+              "sourceChunkId": "PL-13-ce32150ba60b1cd9",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "Restore a sample database quarterly and retain a dated test record",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-14",
+      "checkId": "DR01",
+      "keyword": "Partial",
+      "gemini": "Partial",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-14",
+          "sourceId": "PL-14",
+          "sectionId": "PL-14-80025783a62e03c4",
+          "page": null,
+          "section": null,
+          "text": "Backup selection\nFinance exports the ledger every Friday. Other departmental applications use local backup procedures.",
+          "start": 26,
+          "end": 144,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "Finance exports the ledger every Friday. Other departmental applications use local backup procedures.",
+              "start": 43,
+              "end": 144,
+              "sourceChunkId": "PL-14-80025783a62e03c4",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "Finance exports the ledger every Friday. Other departmental applications use local backup procedures.",
+              "relationship": "Partially Supports",
+              "criterionIds": [],
+              "partialCriterionIds": [
+                "coverage"
+              ],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-14",
+      "checkId": "DR02",
+      "keyword": "Partial",
+      "gemini": "Absent",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-14",
+          "sourceId": "PL-14",
+          "sectionId": "PL-14-ee4b30767a8afdee",
+          "page": null,
+          "section": null,
+          "text": "Restore procedure\nIT restores the latest usable export when asked. The policy does not define a recovery time target.",
+          "start": 146,
+          "end": 263,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "The policy does not define a recovery time target.",
+              "start": 213,
+              "end": 263,
+              "sourceChunkId": "PL-14-ee4b30767a8afdee",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "The policy does not define a recovery time target.",
+              "relationship": "Contradicts",
+              "criterionIds": [],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": [
+                "coverage"
+              ]
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-14",
+      "checkId": "DR03",
+      "keyword": "Partial",
+      "gemini": "Insufficient Evidence",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [],
+      "error": null
+    },
+    {
+      "documentId": "PL-15",
+      "checkId": "VR01",
+      "keyword": "Present",
+      "gemini": "Present",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-15",
+          "sourceId": "PL-15",
+          "sectionId": "PL-15-998ac26af761e417",
+          "page": null,
+          "section": null,
+          "text": "Due diligence\nProcurement checks vendor security controls before approval and records the result in the vendor register.",
+          "start": 31,
+          "end": 151,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "Procurement checks vendor security controls before approval and records the result in the vendor register.",
+              "start": 45,
+              "end": 151,
+              "sourceChunkId": "PL-15-998ac26af761e417",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "Procurement checks vendor security controls before approval and records the result in the vendor register.",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-15",
+      "checkId": "VR02",
+      "keyword": "Present",
+      "gemini": "Present",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-15",
+          "sourceId": "PL-15",
+          "sectionId": "PL-15-0136e14f7afc6446",
+          "page": null,
+          "section": null,
+          "text": "Contracting\nVendors handling sensitive data must commit to breach notification and data deletion in the contract.",
+          "start": 153,
+          "end": 266,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "Vendors handling sensitive data must commit to breach notification and data deletion in the contract.",
+              "start": 165,
+              "end": 266,
+              "sourceChunkId": "PL-15-0136e14f7afc6446",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "Vendors handling sensitive data must commit to breach notification and data deletion in the contract.",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-15",
+      "checkId": "VR03",
+      "keyword": "Present",
+      "gemini": "Present",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-15",
+          "sourceId": "PL-15",
+          "sectionId": "PL-15-e553e8913b3847eb",
+          "page": null,
+          "section": null,
+          "text": "Reassessment\nThe vendor owner reassesses high-risk suppliers annually and tracks open actions.",
+          "start": 268,
+          "end": 362,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "The vendor owner reassesses high-risk suppliers annually and tracks open actions.",
+              "start": 281,
+              "end": 362,
+              "sourceChunkId": "PL-15-e553e8913b3847eb",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "The vendor owner reassesses high-risk suppliers annually and tracks open actions.",
+              "relationship": "Supports",
+              "criterionIds": [
+                "coverage"
+              ],
+              "partialCriterionIds": [],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-16",
+      "checkId": "VR01",
+      "keyword": "Partial",
+      "gemini": "Partial",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-16",
+          "sourceId": "PL-16",
+          "sectionId": "PL-16-dfe8651e6f6e9996",
+          "page": null,
+          "section": null,
+          "text": "Review\nProcurement requests a security questionnaire if a vendor handles employee or customer information.",
+          "start": 142,
+          "end": 248,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "Procurement requests a security questionnaire if a vendor handles employee or customer information.",
+              "start": 149,
+              "end": 248,
+              "sourceChunkId": "PL-16-dfe8651e6f6e9996",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "Procurement requests a security questionnaire if a vendor handles employee or customer information.",
+              "relationship": "Partially Supports",
+              "criterionIds": [],
+              "partialCriterionIds": [
+                "coverage"
+              ],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "documentId": "PL-16",
+      "checkId": "VR02",
+      "keyword": "Partial",
+      "gemini": "Insufficient Evidence",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [],
+      "error": null
+    },
+    {
+      "documentId": "PL-16",
+      "checkId": "VR03",
+      "keyword": "Present",
+      "gemini": "Partial",
+      "model": "gemini-3.1-flash-lite",
+      "evidence": [
+        {
+          "documentId": "PL-16",
+          "sourceId": "PL-16",
+          "sectionId": "PL-16-4d8083ab138628a7",
+          "page": null,
+          "section": null,
+          "text": "Renewal\nLow-risk vendors can renew without a new security review. High-risk vendors require manager approval before renewal.",
+          "start": 250,
+          "end": 374,
+          "matched": [],
+          "aiQuotes": [
+            {
+              "text": "High-risk vendors require manager approval before renewal.",
+              "start": 316,
+              "end": 374,
+              "sourceChunkId": "PL-16-4d8083ab138628a7",
+              "sourceAlignment": "exact",
+              "originalModelQuote": "High-risk vendors require manager approval before renewal.",
+              "relationship": "Partially Supports",
+              "criterionIds": [],
+              "partialCriterionIds": [
+                "coverage"
+              ],
+              "refutedCriterionIds": []
+            }
+          ]
+        }
+      ],
+      "error": null
+    }
+  ]
+}

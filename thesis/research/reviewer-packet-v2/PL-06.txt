@@ -1,0 +1,11 @@
+Incident Response Policy
+
+Signal intake
+Customer support forwards suspicious messages to IT. IT keeps an incident mailbox.
+
+Response
+The support manager decides who should investigate. Temporary isolation is allowed when business services are at risk.
+
+Review
+There is currently no formal post-incident review. Teams may discuss incidents at their weekly meeting.
+

@@ -1,0 +1,1 @@
+ALTER TABLE expert_reviews DROP CONSTRAINT expert_reviews_review_status_check, ADD CONSTRAINT expert_reviews_review_status_check CHECK(review_status IN ('Pending','Confirmed','Overridden','Uncertain'));

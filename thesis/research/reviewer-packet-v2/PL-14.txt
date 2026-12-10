@@ -1,0 +1,11 @@
+Disaster Recovery Policy
+
+Backup selection
+Finance exports the ledger every Friday. Other departmental applications use local backup procedures.
+
+Restore procedure
+IT restores the latest usable export when asked. The policy does not define a recovery time target.
+
+Validation
+The finance owner compares recovered balances with the closing statement before returning the system to service.
+

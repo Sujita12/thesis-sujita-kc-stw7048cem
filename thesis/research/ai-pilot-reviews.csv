@@ -1,0 +1,65 @@
+﻿DocumentId,CheckId,PassA,PassB,SectionIds,Reason
+PL-01,AC01,Insufficient Evidence,Insufficient Evidence,,Approval is described but identity registration is silent.
+PL-01,AC02,Present,Present,PL-01-S1,Owners approve access requests.
+PL-01,AC03,Insufficient Evidence,Insufficient Evidence,PL-01-S3,Emergency access is described without a job-duty restriction.
+PL-01,AC04,Present,Present,PL-01-S2,Managers review production access quarterly.
+PL-01,AC05,Partial,Partial,PL-01-S2,The explicit rule covers departing employees.
+PL-01,AC06,Insufficient Evidence,Insufficient Evidence,,No additional factor is stated.
+PL-02,AC01,Partial,Present,PL-02-S1,Employee record verification before enrollment may satisfy registration in context.
+PL-02,AC02,Insufficient Evidence,Insufficient Evidence,,No accountable approver is required.
+PL-02,AC03,Insufficient Evidence,Insufficient Evidence,PL-02-S2,A separate identity does not restrict duties.
+PL-02,AC04,Insufficient Evidence,Insufficient Evidence,,No periodic review is stated.
+PL-02,AC05,Insufficient Evidence,Insufficient Evidence,,No removal trigger is given.
+PL-02,AC06,Partial,Partial,PL-02-S2,A hardware key is stated without an explicit second factor.
+PL-03,IS01,Present,Present,PL-03-S1,The lead maintains the policy and executives review it annually.
+PL-03,IS02,Present,Present,PL-03-S1;PL-03-S2,Specific security duties are assigned.
+PL-03,IS03,Present,Present,PL-03-S2,Owners register risks and propose treatment.
+PL-03,IS04,Insufficient Evidence,Insufficient Evidence,,Alert monitoring is not described.
+PL-03,IS05,Insufficient Evidence,Insufficient Evidence,,Onboarding training is not addressed.
+PL-04,IS01,Insufficient Evidence,Insufficient Evidence,,Policy ownership and review interval are absent from the text.
+PL-04,IS02,Present,Present,PL-04-S1,Service owners are accountable for control documentation.
+PL-04,IS03,Insufficient Evidence,Insufficient Evidence,,No risk treatment obligation is stated.
+PL-04,IS04,Present,Present,PL-04-S2,The operations team and staffed hours are identified.
+PL-04,IS05,Present,Present,PL-04-S3,Employees receive a security briefing at onboarding.
+PL-05,IR01,Present,Present,PL-05-S1,Staff use the operations hotline.
+PL-05,IR02,Partial,Partial,PL-05-S1;PL-05-S2,Intake and triage are described without identifying who performs triage.
+PL-05,IR03,Insufficient Evidence,Insufficient Evidence,PL-05-S3,Containment documentation is required but authority is unspecified.
+PL-05,IR04,Present,Present,PL-05-S2,The incident lead alerts legal and privacy when customer data may be affected.
+PL-05,IR05,Present,Present,PL-05-S3,Major incidents require a lessons-learned meeting.
+PL-06,IR01,Partial,Partial,PL-06-S1,One reporting path is specified for customer support.
+PL-06,IR02,Partial,Partial,PL-06-S2,A manager selects the investigator without an explicit triage assignment.
+PL-06,IR03,Partial,Partial,PL-06-S2,Isolation is allowed without naming its approver.
+PL-06,IR04,Insufficient Evidence,Insufficient Evidence,,No customer-data escalation is stated.
+PL-06,IR05,Absent,Absent,PL-06-S3,The text explicitly says there is no formal post-incident review.
+PL-07,AU01,Present,Present,PL-07-S1,Authorized duties define permissible work-account use.
+PL-07,AU02,Present,Present,PL-07-S2,Approved storage is required and personal email is prohibited.
+PL-07,AU03,Insufficient Evidence,Insufficient Evidence,,Software approval is not addressed.
+PL-08,AU01,Insufficient Evidence,Insufficient Evidence,PL-08-S1,The policy restricts an email channel rather than account use generally.
+PL-08,AU02,Insufficient Evidence,Insufficient Evidence,,No customer-record transfer rule is stated.
+PL-08,AU03,Partial,Present,PL-08-S2,Asking the service desk before installation may imply prior approval.
+PL-09,DP01,Present,Present,PL-09-S1,Owners classify datasets before sharing.
+PL-09,DP02,Present,Present,PL-09-S2,Restricted records must be encrypted at rest.
+PL-09,DP03,Present,Present,PL-09-S2,Restricted records must be encrypted in transit.
+PL-09,DP04,Present,Present,PL-09-S3,Expired records are deleted subject to legal hold.
+PL-10,DP01,Insufficient Evidence,Insufficient Evidence,PL-10-S1,Recipient and destination checks do not classify records.
+PL-10,DP02,Insufficient Evidence,Insufficient Evidence,,No at-rest encryption rule is stated.
+PL-10,DP03,Insufficient Evidence,Insufficient Evidence,,No in-transit encryption rule is stated.
+PL-10,DP04,Insufficient Evidence,Insufficient Evidence,PL-10-S2,Permission to retain copies through project end gives no deletion requirement.
+PL-11,BC01,Present,Present,PL-11-S1,Critical services and estimated outage limits are maintained.
+PL-11,BC02,Partial,Partial,PL-11-S2,Activation and notifications are described without a continuity procedure.
+PL-11,BC03,Present,Present,PL-11-S3,Annual exercises and recorded gaps are required.
+PL-12,BC01,Partial,Partial,PL-12-S1,Dependencies are named without restoration needs.
+PL-12,BC02,Present,Present,PL-12-S2,Manual manifests maintain dispatch and are reconciled after recovery.
+PL-12,BC03,Absent,Insufficient Evidence,PL-12-S3,No exercise is scheduled this year but the statement does not settle a standing requirement.
+PL-13,DR01,Present,Present,PL-13-S1,Production database backups run daily.
+PL-13,DR02,Present,Present,PL-13-S2,Tier-one recovery has a four-hour target.
+PL-13,DR03,Present,Present,PL-13-S3,Quarterly restoration tests require dated records.
+PL-14,DR01,Partial,Partial,PL-14-S1,The ledger has a cadence but other applications defer to local procedures.
+PL-14,DR02,Absent,Absent,PL-14-S2,The text explicitly excludes a time target from this policy.
+PL-14,DR03,Insufficient Evidence,Insufficient Evidence,PL-14-S3,A post-restore balance check does not establish a periodic restore exercise.
+PL-15,VR01,Present,Present,PL-15-S1,Procurement checks vendor security before approval.
+PL-15,VR02,Present,Present,PL-15-S2,Contracts for sensitive-data vendors require breach notification.
+PL-15,VR03,Present,Present,PL-15-S3,High-risk vendors are reassessed each year.
+PL-16,VR01,Partial,Partial,PL-16-S2,A questionnaire is required in defined cases but approval sequencing is unclear.
+PL-16,VR02,Insufficient Evidence,Insufficient Evidence,,Contractual incident notification is not stated.
+PL-16,VR03,Insufficient Evidence,Insufficient Evidence,PL-16-S3,Renewal approval does not establish periodic security reassessment.

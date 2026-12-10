@@ -1,0 +1,1 @@
+ALTER TABLE assessments DROP CONSTRAINT assessments_processing_status_check, ADD CONSTRAINT assessments_processing_status_check CHECK(processing_status IN ('processing','completed','partial','failed'));

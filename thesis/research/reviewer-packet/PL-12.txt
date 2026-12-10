@@ -1,0 +1,11 @@
+Business Continuity Policy
+
+Dependencies
+The warehouse relies on a regional courier and an internal dispatch system. Supervisors maintain their contact details.
+
+Fallback
+If dispatch is unavailable, print manual manifests using the previous day's template and reconcile them after recovery.
+
+Exercises
+No continuity exercise is scheduled for this year. Managers may review the procedure during routine meetings.
+

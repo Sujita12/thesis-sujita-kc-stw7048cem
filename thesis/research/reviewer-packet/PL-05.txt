@@ -1,0 +1,11 @@
+Incident Response Policy
+
+Reporting
+Staff report suspected incidents to the operations hotline. The on-call analyst records time and affected systems.
+
+Escalation
+If customer information may be affected, the incident lead alerts legal and privacy teams within one hour of triage.
+
+Closure
+The lead documents containment and recovery. A lessons-learned meeting is required for major incidents.
+

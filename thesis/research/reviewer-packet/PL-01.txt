@@ -1,0 +1,11 @@
+Access Control Policy
+
+Access provisioning
+System owners approve access requests against job responsibilities. The help desk keeps the approval in the service ticket.
+
+Review and removal
+Managers review production access each quarter. The identity team removes access by the end of a departing employee's final day.
+
+Emergency access
+Emergency administrators may enable a break-glass account during an outage. The policy does not require approval before activation.
+

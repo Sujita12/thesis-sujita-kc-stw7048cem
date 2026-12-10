@@ -1,0 +1,11 @@
+Data Protection Policy
+
+Data classification
+The data owner records whether a dataset is public, internal, or restricted before it is shared.
+
+Storage and transmission
+Restricted records must be encrypted at rest and in transit. Exceptions require written approval from Security.
+
+Disposal
+Delete expired records using the approved deletion workflow. Legal holds suspend normal deletion.
+

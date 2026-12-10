@@ -1,0 +1,33 @@
+﻿CheckId,PolicyCategory,ISOAnnexA,SOCTSC,PolicyEvidenceQuestion
+AC01,Access Control Policy,A.5.16,CC6.2,Does the policy require identity registration before credentials are issued?
+AC02,Access Control Policy,A.5.18,CC6.2,Does the policy require authorization from an accountable role before granting access?
+AC03,Access Control Policy,A.8.2,CC6.3,Does the policy limit elevated permissions to justified job duties?
+AC04,Access Control Policy,A.5.18,CC6.3,Does the policy require periodic access review and identify who performs it?
+AC05,Access Control Policy,A.5.18,CC6.2,Does the policy require removing access when authorization ends?
+AC06,Access Control Policy,A.8.5,CC6.1,Does the policy specify an additional authentication factor for privileged accounts?
+IS01,Information Security Policy,A.5.1,CC5.3,Does the policy assign ownership of the policy and specify a review interval?
+IS02,Information Security Policy,A.5.2,CC1.3,Does the policy assign security responsibilities to defined roles?
+IS03,Information Security Policy,,CC3.2,Does the policy require owners to document identified risks and propose treatment?
+IS04,Information Security Policy,A.8.16,CC7.2,Does the policy specify who monitors security alerts and when they are monitored?
+IS05,Information Security Policy,A.6.3,CC2.2,Does the policy require security training during onboarding?
+IR01,Incident Response Policy,A.6.8,CC7.3,Does the policy specify how staff report suspected incidents?
+IR02,Incident Response Policy,A.5.25,CC7.3,Does the policy require triage by a defined role?
+IR03,Incident Response Policy,A.5.26,CC7.4,Does the policy define who can authorize containment?
+IR04,Incident Response Policy,A.5.26,CC7.4,Does the policy require escalation when customer data may be affected?
+IR05,Incident Response Policy,A.5.27,CC7.5,Does the policy require a review to capture lessons after major incidents?
+AU01,Acceptable Use Policy,A.5.10,,Does the policy define permissible uses of work accounts?
+AU02,Acceptable Use Policy,A.5.14,CC6.7,Does the policy restrict transfers of customer records to unapproved channels?
+AU03,Acceptable Use Policy,A.8.19,CC8.1,Does the policy require approval before installing unapproved software?
+DP01,Data Protection Policy,A.5.12,C1.1,Does the policy require identifying restricted data before sharing?
+DP02,Data Protection Policy,A.8.24,CC6.1,Does the policy require encryption of restricted data at rest?
+DP03,Data Protection Policy,A.8.24,CC6.7,Does the policy require encryption of restricted data in transit?
+DP04,Data Protection Policy,A.8.10,C1.2,Does the policy require disposal when the authorized retention period ends?
+BC01,Business Continuity Policy,A.5.30,A1.2,Does the policy identify critical services and their restoration needs?
+BC02,Business Continuity Policy,A.5.29,A1.2,Does the policy define how to continue operations during an outage?
+BC03,Business Continuity Policy,A.5.30,A1.3,Does the policy require testing continuity procedures and recording the results?
+DR01,Disaster Recovery Policy,A.8.13,A1.2,Does the policy set a backup frequency for production data?
+DR02,Disaster Recovery Policy,A.5.30,A1.2,Does the policy state a time target for restoring critical systems?
+DR03,Disaster Recovery Policy,A.8.13,A1.3,Does the policy require periodic restore testing and evidence retention?
+VR01,Vendor Risk Management Policy,A.5.19,CC9.2,Does the policy require security due diligence before a vendor is approved?
+VR02,Vendor Risk Management Policy,A.5.20,CC9.2,Does the policy require vendor contracts to address incident notification?
+VR03,Vendor Risk Management Policy,A.5.22,CC9.2,Does the policy require periodic security reassessment of high-risk vendors?

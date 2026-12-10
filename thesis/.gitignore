@@ -1,0 +1,10 @@
+node_modules/
+tmp/
+data/
+
+.env
+.env.*
+!.env.example
+private-documents/
+
+.neon
